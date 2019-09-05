@@ -44,15 +44,15 @@ As mentioned in the introduction, not only the current target user, all human st
 
 
 # 5.0 Team
-## Nelson Gregory @NinjaNelson
+## Nelson Gregory
 
-## Russell Jackson @RussJ88
+## Russell Jackson
 
-## Dimitri Filippakis @DimiFili
+## Dimitri Filippakis
 
-## Eddy Zhu @EddyZhu12
+## Eddy Zhu 
 
-## Bruce Zhu @brucezhu-0214
+## Bruce Zhu 
 
 # 6.0 SCORE Analysis
 
