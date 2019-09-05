@@ -1,8 +1,17 @@
 # 1.0 Introduction
+Most people had the late experience. This is not a shame but it is not to advocate. There actually are so many solutions to solve this late problem in this course during the contact or other sessions. Students with no lateness, which increased the level of participation of students in this course. For example, this course is using methods like the attendance to interfere with the lateness and non-participation of students. For this bad habit of being late, we aim to intervene in this behaviour by designing the mobile application. Finally, to amend such bad habits of lateness. The main target user group for this mobile application design is the university students, but other people may be listed as target users in the future. Therefore, the problem space is that our design needs to solve the late behaviour of university students. Through the interaction design of this mobile application, it will intervene and amend the late behaviour of the target users, and finally reinforce the good habits for the target users that means users would not late anymore. The main way to create a habit involves three steps. There is an article (Cao, 2015) mentioned the main way to create a habit involves three steps (shown in the figure), and good feedback and rewards strengthen this new habit.<br><br>
+![Figure 1.1](https://user-images.githubusercontent.com/33112883/64347045-96e65680-d036-11e9-9940-b31e18009fa7.png)
+<br><p align="center">(Figure 1.1 The Route for Building a New Habit)</p>
+
+For example, some reward functions are used to encourage users, or mutual supervision between users and users to interfere with the lateness behaviour. The context of the usage is at the university before the user walks into the lecture room. And this mobile application design aims to solve the late arrival problem for university students to a certain extent.
 
 # 2.0 Domain Space
 
 # 3.0 Design Opportunity
+As mentioned in the introduction, not only the current target user, all human statistics problems have to face late problems and behaviours. Just like one of the faculty members from this course mentioned that one family member is always late. So they tell this member an early time point to improve the late behaviour of the family member by intervening with the late behaviour. Although this early time point in time still means late, it solved the problem.
+<br><br>There is something that we found and has shown in the domain research section, the outcome from those research that there are some methods to amend this bad habit of lateness. It likes employing tokens helped to reduce lateness behaviour (Simeon, M. I. & Umaru, 2015). Oppositely, another paper (Gneezy, Meier & Rey-Biel, 2011) mentioned the minor penalties increased the lateness. These two points are with the contradiction point. To break this contradiction point, that is the design opportunity to include some functionalities and based on this contradiction point.
+<br><br>For the target users for this product, the university student has not appeared from any current research. Using the university students for the lateness problems space that can increase the opportunity for this product design.
+<br><br>In the current design market, few solutions for this problem space which use social and mobile technology. The advantage is we have more design opportunities in this area without disturb, and bring the advancing design inspirations for this lateness behaviour amending in the social and mobile area and hope it can amend the lateness behaviour for university students effective.
 
 # 4.0 Plan of Work
 * Initial Requirements & Design (Week 8)
@@ -35,15 +44,15 @@
 
 
 # 5.0 Team
-## Nelson Gregory
+## Nelson Gregory @NinjaNelson
 
-## Russell Jackson
+## Russell Jackson @RussJ88
 
-## Dimitri Filippakis
+## Dimitri Filippakis @DimiFili
 
-## Eddy Zhu
+## Eddy Zhu @EddyZhu12
 
-## Bruce Zhu
+## Bruce Zhu @brucezhu-0214
 
 # 6.0 SCORE Analysis
 
