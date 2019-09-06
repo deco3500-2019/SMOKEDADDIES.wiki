@@ -3,7 +3,7 @@ Most people have experienced being late. This isn't something you should be asha
 ![Figure 1.1](https://user-images.githubusercontent.com/33112883/64347045-96e65680-d036-11e9-9940-b31e18009fa7.png)
 <br><p align="center">(Figure 1.1 The Route for Building a New Habit)</p>
 
-For example, some reward functions are used to encourage users, or mutual supervision between users and users to interfere with the lateness behaviour. The context of the usage is at the university before the user walks into the lecture room. And this mobile application design aims to solve the late arrival problem for university students to a certain extent.
+For example, some reward functions are used to encourage users, or mutual supervision between users and users to interfere with being late. The context of this application is set to be at universities before the user walks into the lecture room. This system aims to solve the late arrival problem for university students by creating new healthy habits.
 
 # 2.0 Domain Space
 For this domain, we mainly aim to find out the relationship between lateness behaviour and how to amend this bad behaviour, when the university student comes through the classroom if students late or not. And that is our design context as well. The problem space is that we want this product to amend the behaviour of lateness. We aimed to find out some effective information can solve the problem space. The domain background research results could find below.
