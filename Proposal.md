@@ -104,7 +104,7 @@ Also collecting those data from the university testers, which will help us in re
 
 <br>Options:<br>
 * In regards to the team:
-  *As mentioned above, the project has a time constraint, our team risks being unable to achieve part of our goals. Team members might not be able to learn and improve the skills they intended.
+  * As mentioned above, the project has a time constraint, our team risks being unable to achieve part of our goals. Team members might not be able to learn and improve the skills they intended.
 On the other hand, team members have the opportunity to gain new skills they never knew before and hone existing skills.
 * In regards to the project:
   * Based on further research about the domain and data gathering from our user testing, we will produce different types of prototypes and test them. Since our prototype will not have fully functional, there will have the opportunity to further develop and refine the project. 
