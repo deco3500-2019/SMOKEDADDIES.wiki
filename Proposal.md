@@ -63,7 +63,7 @@ As mentioned in the introduction, not only the current target user, all human st
 | 12 | Create promotional material | Adobe Illustrator | 18/10/19 |
 | 13 | Make final revisions to MVP | Slackbot API | 21/10/19 |
 | 13 | Print promotional material | Print Shop | 21/10/29
-| 13 | Present product at exhibition | Exhibition | ? |
+| 13 | Present product at exhibition | Exhibition | Pending |
 
 
 
