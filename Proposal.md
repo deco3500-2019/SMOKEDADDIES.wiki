@@ -14,9 +14,10 @@ For this domain, we mainly aim to find out the relationship between lateness beh
 
 # 3.0 Design Opportunity
 As mentioned in the introduction, not only the current target user, all human statistics problems have to face late problems and behaviours. Just like one of the faculty members from this course mentioned that one family member is always late. So they tell this member an early time point to improve the late behaviour of the family member by intervening with the late behaviour. Although this early time point in time still means late, it solved the problem.
-<br><br>There is something that we found and has shown in the domain research section, the outcome from those research that there are some methods to amend this bad habit of lateness. It likes employing tokens helped to reduce lateness behaviour (Simeon, M. I. & Umaru, 2015). Oppositely, another paper (Gneezy, Meier & Rey-Biel, 2011) mentioned the minor penalties increased the lateness. These two points are with the contradiction point. To break this contradiction point, that is the design opportunity to include some functionalities and based on this contradiction point.
+<br><br>There is something that we found and has shown in the domain research section, the outcome from those research that there are some methods to amend this bad habit of lateness. It likes employing tokens helped to reduce lateness behaviour [6]. Oppositely, another paper [2] mentioned the minor penalties increased the lateness. These two points are with the contradiction point. To break this contradiction point, that is the design opportunity to include some functionalities and based on this contradiction point.
 <br><br>For the target users for this product, the university student has not appeared from any current research. Using the university students for the lateness problems space that can increase the opportunity for this product design.
 <br><br>In the current design market, few solutions for this problem space which use social and mobile technology. The advantage is we have more design opportunities in this area without disturb, and bring the advancing design inspirations for this lateness behaviour amending in the social and mobile area and hope it can amend the lateness behaviour for university students effective.
+
 
 # 4.0 Plan of Work
 * Initial Requirements & Design (Week 8)
@@ -109,11 +110,25 @@ On the other hand, team members have the opportunity to gain new skills they nev
 * Because our project will be a human-centred design, the data gathering from the testers of the concept may not as expected by our team. Also, testers may not appreciate using a concept without fully functional to do the tasks they want to do. Thus we need to fully explain the test protocol of user testing. Also, the testers might find our concept does not suit their specific needs because of not fully functional and will not use it at all.
 
 # 7.0 Reference
-[1]<br>Lorraine E. Maxwell and Suzanne L. Schechtman, “The Role of Objective and Perceived School Building Quality in Student Academic Outcomes and Self-Perception,” Children, Youth and Environments, vol. 22, no. 1, pp. 23–51, 2012. Available: https://www.jstor.org/stable/pdf/10.7721/chilyoutenvi.22.1.0023.pdf?refreqid=excelsior%3A481e373aedd612fad1213bc4c2115531&seq=1#page_scan_tab_contents
-<br><br>[2]<br>U. Gneezy, S. Meier, and P. Rey-Biel, “When and Why Incentives (Don’t) Work to Modify Behavior,” Journal of Economic Perspectives, vol. 25, no. 4, pp. 191–210, Nov. 2011. Available: https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.25.4.191
-<br><br>[3]<br>“Disruptive Behaviour in Religious and Secular High Schools: Teachers’ and Students’ Attitudes - Shlomo Romi, 2004.” [Online]. Available: https://journals.sagepub.com/doi/pdf/10.7227/RIE.71.8?casa_token=h9tKVzj8npcAAAAA%3AIa08MugSG7BKcXF7mY-riBm8Nj8mdzuM0RakYqlCCkg2-34E6juftDPySgPyByyEgWcKxxVExL33nw&. [Accessed: 06-Sep-2019].
-<br><br>[4]<br>“Lateness to meetings: Examination of an unexplored temporal phenomenon: European Journal of Work and Organizational Psychology: Vol 23, No 3.” [Online]. Available: https://www.tandfonline.com/doi/full/10.1080/1359432X.2012.745988. [Accessed: 06-Sep-2019].
-<br><br>[5]<br>“Late Attendance Research,” Google Docs. [Online]. Available: https://docs.google.com/document/d/1kEsGOi8hECtPF2uvR16I6uwh7df-P50Nh1XGHHKiGoM/edit?usp=embed_facebook. [Accessed: 06-Sep-2019].
-<br><br>[6]<br>I. Simeon, “Efficacy of Token Economy -Technique in Reducing Lateness Behaviour among Primary School Pupils in Kaduna Metopolis, Nigeria,” Journal of Sociology, vol. 7, p. 12, 2015. Available: https://www.icidr.org/jspap-vol7-no3-dec2015/Efficacy%20of%20Token%20Economy-Technique%20on%20Reducing%20Lateness%20Behaviour%20among%20Primary%20School%20Pupils%20in%20Kaduna%20Metropolis-Kaduna%20State-Nigeria.pdf
-<br><br>[7]<br>B. Gardner and A. L. Rebar, “Habit Formation and Behavior Change,” Oxford Research Encyclopedia of Psychology, Apr. 2019. Available:
+[1]
+<br>Lorraine E. Maxwell and Suzanne L. Schechtman, “The Role of Objective and Perceived School Building Quality in Student Academic Outcomes and Self-Perception,” Children, Youth and Environments, vol. 22, no. 1, pp. 23–51, 2012. Available: https://www.jstor.org/stable/pdf/10.7721/chilyoutenvi.22.1.0023.pdf?refreqid=excelsior%3A481e373aedd612fad1213bc4c2115531&seq=1#page_scan_tab_contents
+<br><br>[2]
+<br>U. Gneezy, S. Meier, and P. Rey-Biel, “When and Why Incentives (Don’t) Work to Modify Behavior,” Journal of Economic Perspectives, vol. 25, no. 4, pp. 191–210, Nov. 2011. Available: https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.25.4.191
+<br><br>[3]
+<br>“Disruptive Behaviour in Religious and Secular High Schools: Teachers’ and Students’ Attitudes - Shlomo Romi, 2004.” [Online]. Available: https://journals.sagepub.com/doi/pdf/10.7227/RIE.71.8?casa_token=h9tKVzj8npcAAAAA%3AIa08MugSG7BKcXF7mY-riBm8Nj8mdzuM0RakYqlCCkg2-34E6juftDPySgPyByyEgWcKxxVExL33nw&. [Accessed: 06-Sep-2019].
+<br><br>[4]
+<br>“Lateness to meetings: Examination of an unexplored temporal phenomenon: European Journal of Work and Organizational Psychology: Vol 23, No 3.” [Online]. Available: https://www.tandfonline.com/doi/full/10.1080/1359432X.2012.745988. [Accessed: 06-Sep-2019].
+<br><br>[5]
+<br>“Late Attendance Research,” Google Docs. [Online]. Available: https://docs.google.com/document/d/1kEsGOi8hECtPF2uvR16I6uwh7df-P50Nh1XGHHKiGoM/edit?usp=embed_facebook. [Accessed: 06-Sep-2019].
+<br><br>[6]
+<br>I. Simeon, “Efficacy of Token Economy -Technique in Reducing Lateness Behaviour among Primary School Pupils in Kaduna Metopolis, Nigeria,” Journal of Sociology, vol. 7, p. 12, 2015. Available: https://www.icidr.org/jspap-vol7-no3-dec2015/Efficacy%20of%20Token%20Economy-Technique%20on%20Reducing%20Lateness%20Behaviour%20among%20Primary%20School%20Pupils%20in%20Kaduna%20Metropolis-Kaduna%20State-Nigeria.pdf
+<br><br>[7]
+<br>B. Gardner and A. L. Rebar, “Habit Formation and Behavior Change,” Oxford Research Encyclopedia of Psychology, Apr. 2019. Available:
 https://oxfordre.com/psychology/view/10.1093/acrefore/9780190236557.001.0001/acrefore-9780190236557-e-129
+<br><br>[8]
+<br>Cao, J. (2019). “How To Change User Habits With Interaction Design,” [online] The Next Web. Available at: https://thenextweb.com/dd/2015/03/11/how-to-change-user-habits-with-interaction-design/
+<br><br>[9]
+<br>Adler, S., & Golan, J. (1981). “Lateness as a withdrawal behavior,” Journal of Applied Psychology, vol.66, No 5, pp.544-554, [online] The Next Web. Available at: 
+http://dx.doi.org/10.1037/0021-9010.66.5.544
+<br><br>[10]
+<br>Morgan, N. and Ellis, G. (2019). “A Kit Bag for Promoting Positive Behaviour in the Classroom,” [online] Google Books. Available at: https://books.google.com.au/books?hl=en&lr=&id=GGcSBQAAQBAJ&oi=fnd&pg=PA3&dq=lateness+behaviour&ots=lVJ4Sui_Sh&sig=oONOK4rYAppxlYsH82a76pDooRo&redir_esc=y#v=onepage&q=lateness%20behaviour&f=false
