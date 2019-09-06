@@ -1,1 +1,1 @@
-Welcome to the SomkeDaddies wiki!
+Welcome to the SMOKEDADDIES wiki!
