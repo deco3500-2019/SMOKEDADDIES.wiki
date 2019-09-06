@@ -82,17 +82,17 @@ Strengths:<br>
   * Diversity in the team background. Team members are able to provide cultural insights into lateness as this may vary across different cultures.
   * Our team comprises of 5 team members, with skills ranging from front-end/back-end programming, database management to the UX/UI design. All the team members have experience in UX/UI design, thus we can process professional user-based research and user testing. Also, we can gather more users’ data from user testing based on the knowledge we learned.
 Members of our team have great personable skills and will be great at interviewing users to understand their needs and concerns within the system.
+  * Members of our team have great personable skills and will be great at interviewing users to understand their needs and concerns within the system.
 * In regard to the project:
-  * The abundance of technologies. The subject area is large in scale and many technologies are applicable. 
+  * Abundance of technologies. The subject area is large in scale and many technologies are applicable.
   * Because our target users are university students, the testers of further user testing are easy to find. And they can provide more detailed results of the user testing because most university students have the experience of late.
-Also collecting those data from the university testers, which will help us in refining our concept to appeal to the university students.
+  * Also collecting those data from the university testers, which will help us in refining our concept to appeal to the university students.
   * There are many existing concepts which have the same purpose of our project, thus providing us with plenty of resources in concept design.
-  * These resources aid in the brainstorming and further refinement of our project development. The existing concepts also can insight us to fix our issues may be faced during the concept development.
+  * These resources aid in the brainstorming and further refinement of our project development. The existing concepts also can insight us to fix our issues may faced during the concept development.
   * Those resources provide us with a deeper understanding of user behaviours and intentions when using the existing applications with the same purpose.
-
 <br>Challenges:<br>
 * In regards to the team:
-  * Good teamwork is vital to a successful project and it is important that our team has a clear goal of the project in mind. But all the team members are from different majors and backgrounds, it is difficult to avoid the conflict within the team
+  * Good teamwork is vital to a successful project and it is important that our team has a clear goal of the project in mind. But all the team members are from different majors and backgrounds, it is difficult to avoid the conflict within the team.
   * To encounter this, our team has the team contract with the communication agreement and a conflict resolution agreement, which can provide a way to deal with the conflict situation occurred.
 * In regards to the project:
   * An area where little research has been done concerning the effects of lateness in an academic setting. Most studies conducted have been concerned with the workplace and productivity levels as opposed to academic results.
