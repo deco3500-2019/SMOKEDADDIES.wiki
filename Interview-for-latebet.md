@@ -84,7 +84,7 @@ Tell a little bit of info about the system, then ask the following
 
 8. I think I will because I don’t want to bet on arriving late.
 
-## Interviewee 4 - Kevin
+## Interviewee 5 - Kevin
 2. Sometimes I late for the classes. Cus I need to take the train and transfer to the uni. In general, I am not a late person and me always on time.
 
 3. Maybe just some minutes, if I can catch the train on time.
@@ -99,7 +99,7 @@ Tell a little bit of info about the system, then ask the following
 
 8. I will feel ashamed when those guys bet me are late for the class. And I think it can push me not late anymore.
 
-## Interviewee 5 - Ian
+## Interviewee 6 - Ian
 2. Maybe just a few minutes sometimes. The reason is the traffic issue. I am living in Sunnybank, which is a little bit far from here.
 
 3. No specific time. I will pass that session if I late about 30 mins.
@@ -114,7 +114,7 @@ Tell a little bit of info about the system, then ask the following
 
 8. I think that’s a good way to make me not late anymore.
 
-## Interviewee 5 - Ying
+## Interviewee 7 - Ying
 2. Not often that I late for something, I am not a late person.
 
 3. Only less than 5 min if I really late.
