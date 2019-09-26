@@ -23,7 +23,7 @@ Tell a little bit of info about the system, then ask the following
 
 8. If you arrived late and you were betted on arriving late, would you feel more motivated to come earlier or would you feel more ashamed? Why would you feel more ashamed? 
 
-#Interview Answer
+# Interview Answer
 ## Interviewee 1 - Daniel
 1. Many factors that he can be the reason he is late, traffic, unexpected sleeping, error in time management. “Don’t like being late”, “Never a freak about being on time”, “if it’s a course where I'm learning I didn't' want to be the sh*t teammate”, “if its a course where I'm getting paid then I will be on time”. 
 
