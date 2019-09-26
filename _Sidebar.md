@@ -4,6 +4,6 @@
    ### Low-Fidelity Prototype
  
 ## Research Overview
-   [Interview for latebetV1.0](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults)
+   [Interview for latebet idea](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults)
 
-   [Analysis for latebetV1.0](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Analysis)
+   [Analysis for latebet idea](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Analysis)
