@@ -1,0 +1,1 @@
+![survey_result](https://user-images.githubusercontent.com/33112883/66530077-95361400-eb49-11e9-9166-e5581fc20ccb.png)
