@@ -1,8 +1,9 @@
 ## Home
    [Project Proposal](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Proposal)
 ## Design Process
-   [Low-Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
- 
+   [Low-Fidelity Prototype]()
+
+   [High-Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
 ## Research Overview
    [Interview for latebet idea](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults)
 
