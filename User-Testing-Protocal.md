@@ -1,52 +1,22 @@
-### Team Name
-Smokedaddies
+#### Test Process:
 
-### Participant/Tester
-University Students<br>
-Mock a group of students up as a class to test.
+Provide Senario to Testers->Testers place bets->Interview Testers on their predictions and experience->Determine if Target was early or late->Interview target who was bet on->Interview Testers about their experiences.
 
-### Prototype for testing
-Latebet Slackbot: https://github.com/deco3500-2019/SMOKEDADDIES
+#### Instructions for team:
+The testers will be sending messages to an account run by the team called @lb. This user will be a member of the workspace and all messages will be posted in a separate channel for the purpose of this exercise. 
 
-### Preparations before the testing
-1. Create a private channel for user testing
-2. @latebet in this Slack Channel
-
-### Precautions of the Results Authenticities
-1. For this prototype, make sure the target users test prototype.<br>
-2. Hide the testing/observation tasks and the interview questions up to avoid the testing meaningless then fail the testing.<br>
-3. To ensure the authenticity of the data, if the participant is willing to participate do the test, let the participant sign the test protocol first before the testing. And sign your name also.<br>
-4. Once tester (participant) and observer (you) are ready, you can start testing.
-
-### Instructions of the testing
-Tell the participants about the background of the prototype in details as possible. And tell them what tasks (see in the Observation Tasks Section below) the participant needs to do by himself/herself. Please do not tell them how to finish the tasks until the testing is finished. 
-The duration of testing should in 10 mins unless the participant feels confused.
-Answer the questions from participant if he/she has any questions of the background instructions. Start the testing when participant is ready.
-
-### Data records
-Write down the results as the raw data. You need to record which observation tasks reactions from participants while testing, and the response of the interview questions after the observation tasks.
-It is optional to take a video about the participant is doing the observation tasks and the interview.
-
-### Observation tasks
-Ask them to finish tasks those shown below when the participant is ready, ask the happening when participant stuck on any task, and finish the test when the time is up.
-1.
+#### Purpose:
+The purpose of this exercise is to test the effectiveness of the application by simulating an automated system. 
 
 
-### Interview Questions
-Ask the participant after the observation tasks, and please record the response of interview questions.
-1.
+#### Scenario for test subjects:
+You are a student/teacher in DECO3500 who regularly attends class. You notice that one of your colleagues is occasionally late and you would like to try and encourage them to be early. You have heard of a new Slack Application called Latebet, where you bet on your colleagues for points to correct their tardy behaviour. Your goal is to motivate your colleague to be early to class today by placing a bet on them being late for 10 points. But beware!! If they attend early they will take the 10 points from you!
 
+#### Available Commands:
 
-### Test Closing
-The test phase is over and participant free to leave. Tell the participant that his/her reactions, feedback or response will be used to analyze then iterate our product.
+__@lb place bet__ - place a bet on a colleague
 
-### Data Collection and Categorizing
-Collect the data use the card sort or other collecting methods into the different categories. And discuss collecting data and categorizing data problems for later use. Then record which data (reactions, feedback or response) hard to gather and category. These will be after the closing of test.<br>
-__Sorting level 1:__ the UX issues and the functionality issues.<br>
-__Sorting level 2:__ already exists issues (old) and nonexistent issues (new).<br>
-__Sorting level 3:__ totally useless, may be useless, useful and totally useful.
+__@lb show leaderboard__ - view the leaderboard
 
-
-
-
+__@lb show bets__ - show the currently placed bets.
 
