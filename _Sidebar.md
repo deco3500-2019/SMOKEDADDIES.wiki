@@ -11,7 +11,7 @@
 
    [Scenario Script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script)
 
-   [User Testing Protocal](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Testing-Protocal)
+   [User Testing Guide](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Testing-Protocal)
 
 ## Promotion Materials
    [Feedback from the first presentation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Feedback-of-First-Presentation)
