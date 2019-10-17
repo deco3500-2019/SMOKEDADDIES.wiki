@@ -13,7 +13,7 @@
 
    [User Testing Guide](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Testing-Protocal)
 
-   [TAM&SUS Testing]()
+   [Result of TAM & SUS Testing](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/TAM-&-SUS-Testing)
 ## Promotion Materials
    [Feedback from the first presentation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Feedback-of-First-Presentation)
 
