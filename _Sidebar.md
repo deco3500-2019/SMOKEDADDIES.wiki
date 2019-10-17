@@ -19,4 +19,4 @@
 
    [Analysis for latebet idea](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Analysis)
 
-   [Cognitive Walk And User Evaluation]()
+   [User Evaluation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Evaluation)
