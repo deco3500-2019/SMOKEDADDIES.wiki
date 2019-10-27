@@ -1,5 +1,8 @@
 ## Home
+
    [Overview](https://github.com/deco3500-2019/SMOKEDADDIES/wiki)
+
+## Reasearch & Proposal
 
    [Background Reasearch](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Background-Research)
 
