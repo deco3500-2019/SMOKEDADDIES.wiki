@@ -1,5 +1,11 @@
 ## Home
+   [Overview](https://github.com/deco3500-2019/SMOKEDADDIES/wiki)
+
+   [Background Reasearch](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Background-Research)
+
    [Project Proposal](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Proposal)
+
+   
 
 ## Design Process
    [Low-Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
