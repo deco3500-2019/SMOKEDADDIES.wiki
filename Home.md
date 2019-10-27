@@ -2,3 +2,43 @@
  <img src="https://user-images.githubusercontent.com/54055843/67628708-06015e00-f8b6-11e9-86a5-c91d6be39fb8.png"  height="300" width="300" text-align="center">
  <h3 align="center">Welcome to the SMOKEDADDIES wiki!</h3>
 </p>
+
+# Poster & Brochure
+The poster and the brochure were used as the introductions at the showcase. These 2 materials showed with textures and visualisation, which makes audiences clearly understand our product and easier to get started. The poster and brochure included our product concept, problem space, how it works and development process. We maintained the consistency and aesthetics as we can for the designs of the poster and brochure. In the designs of the icons, we drew the main features of the product into the icons and with the text description to describe what the product is and how the entire product works.
+
+## Poster
+![poster2](https://user-images.githubusercontent.com/54055843/67628726-4cef5380-f8b6-11e9-91d6-9a056ad02b2d.png)
+
+## Brochure
+![brochure](https://user-images.githubusercontent.com/54055843/67630410-d280fc80-f8d2-11e9-87ec-2377cdabeb6c.png)
+
+# Prototype
+Access the Prototype from [Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
+
+# How To Use It
+The entire use of the application has three main phases. The order is shown in the three
+icons below. 
+
+- The first phase is the __“Declaring”__, @ the slack bot who are the potential latecomers of this class session. 
+
+- The second phase __“Betting”__ is to declare the number of points you want to bet on those latecomers and put that into the pool. These 2 phases will start more than an hour before class. 
+
+- The final phase is the __“Dividing”__, points from the pool will be divided to participants based on the results of the bet. The number of points of the loser will be assigned to the winner. The betting results and the points dividing will be raised at the start of the class.
+
+# Summary
+## Concept Description
+Latebet is a Slackbot that aims to solve the current issue surrounding students behaviour in tardiness. We, Smokedaddies, want to reduce and reinforce this unwanted behaviour through this fun way. Users may bet on their peers in hopes that betting encourages their peer to come to class on time. In hopes that students are determined to prove others wrong, this  Slackbot helps in enforcing users into coming to class on time. Gradually this should increase the user’s tardiness in coming to class on time. The point system is an additional feature that encourages users to bet, so that there is a reward system for betting correctly.
+
+## Problem Space
+The focuses are on human behaviour, though more specifically tardiness in university students. Throughout the research, it has been found that this is a prevalent issue, one that is very detrimental to students that allow themselves to be affected by this. Studies have shown that if a person is aware that they are late the chance of an unexplained absence is greater than an explained absence which means that there is a lack of incentive to attend for that day once late. This paper went on, however, to explain that stimulation within the workplace had a direct correlation to lateness, where highly engaging environments boast lesser numbers of late employees. The method to do this is with an abstract incentive (to be described within the Design Opportunity section), hence changing the behaviour of all the tardy students.
+
+## Design Process
+### Idea Generation
+We process the first interview of the idea generation, access the [result of the first interview](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults)
+### Low Fidelity Prototype
+Access the [Low Fidelity Prototype]()
+
+# F
+
+
+
