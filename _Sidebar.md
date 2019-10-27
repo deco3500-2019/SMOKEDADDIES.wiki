@@ -15,6 +15,8 @@
 
 
    [Result of TAM & SUS Testing](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/TAM-&-SUS-Testing)
+
+   [Interview about latebet High-fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-High-fidelity-Prototype)
 ## Promotion Materials
    [Feedback from the first presentation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Feedback-of-First-Presentation)
 
