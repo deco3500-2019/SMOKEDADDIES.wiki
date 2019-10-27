@@ -3,9 +3,9 @@
 
    [Latebet Overview](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Latebet-Overview)
 ## Design Process
-   [Low-Fidelity Prototype]()
+   [Low-Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
 
-   [High-Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
+   [High-Fidelity Prototype](https://glitch.com/edit/#!/frill-myrtle)
 ## Research Overview
    [Interview for latebet idea](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults)
 
