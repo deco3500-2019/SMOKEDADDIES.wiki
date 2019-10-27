@@ -1,7 +1,4 @@
-<p align="center">
- <img src="https://user-images.githubusercontent.com/54055843/67628708-06015e00-f8b6-11e9-86a5-c91d6be39fb8.png"  height="300" width="300" text-align="center">
- <h3 align="center">Welcome to the SMOKEDADDIES wiki!</h3>
-</p>
+
 
 # Poster & Brochure
 The poster and the brochure were used as the introductions at the showcase. These 2 materials showed with textures and visualisation, which makes audiences clearly understand our product and easier to get started. The poster and brochure included our product concept, problem space, how it works and development process. We maintained the consistency and aesthetics as we can for the designs of the poster and brochure. In the designs of the icons, we drew the main features of the product into the icons and with the text description to describe what the product is and how the entire product works.
