@@ -1,22 +1,22 @@
 
-# Overview
-# Poster & Brochure
+# 1. Overview
+# 1.1 Poster & Brochure
 The poster and the brochure were used as the introductions at the showcase. These 2 materials showed with textures and visualisation, which makes audiences clearly understand our product and easier to get started. The poster and brochure included our product concept, problem space, how it works and development process. We maintained the consistency and aesthetics as we can for the designs of the poster and brochure. In the designs of the icons, we drew the main features of the product into the icons and with the text description to describe what the product is and how the entire product works.
 
-## Poster
+## 1.1.1 Poster
 ![poster2](https://user-images.githubusercontent.com/54055843/67628726-4cef5380-f8b6-11e9-91d6-9a056ad02b2d.png)
 
-## Brochure
+## 1.1.2 Brochure
 ![brochure](https://user-images.githubusercontent.com/54055843/67630410-d280fc80-f8d2-11e9-87ec-2377cdabeb6c.png)
 
-# Prototype
+# 2. Prototype
 There are two main prototypes for this product. One early prototype and the other is the perfection of the early prototype. The two prototypes are low-fidelity prototypes and high-fidelity prototypes. The low-fidelity prototype was proven by Python code. To demonstrate the functionalities of this product and the initial prototype of how to interact with users. The high-fidelity prototype is the prototype of Slackbot. The main purpose of the high-fidelity one is to tell the user how to implement our concept and design in Slackbot through the form Slack, which is a mobile and social platform that is often used in class. So, it is great to show our thoughts.
 
 Access the Low-fidelity Prototype from [Low-fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
 
 Access the High-fidelity Prototype **@latebet** in the slack and check the coding stuff from https://glitch.com/edit/#!/frill-myrtle
 
-# How To Use It
+# 3. How To Use It
 The entire use of the application has three main phases. The order is shown in the three
 icons below. 
 
@@ -26,36 +26,36 @@ icons below.
 
 - The final phase is the __“Dividing”__, points from the pool will be divided to participants based on the results of the bet. The number of points of the loser will be assigned to the winner. The betting results and the points dividing will be raised at the start of the class.
 
-# Summary
-## Concept Description
+# 4. Summary
+## 4.1 Concept Description
 Latebet is a Slackbot that aims to solve the current issue surrounding students behaviour in tardiness. We, Smokedaddies, want to reduce and reinforce this unwanted behaviour through this fun way. Users may bet on their peers in hopes that betting encourages their peer to come to class on time. In hopes that students are determined to prove others wrong, this  Slackbot helps in enforcing users into coming to class on time. Gradually this should increase the user’s tardiness in coming to class on time. The point system is an additional feature that encourages users to bet so that there is a reward system for betting correctly.
 
-## Problem Space
+## 4.2 Problem Space
 The focuses are on human behaviour, though more specifically tardiness in university students. Throughout the research, it has been found that this is a prevalent issue, one that is very detrimental to students that allow themselves to be affected by this. Studies have shown that if a person is aware that they are late the chance of an unexplained absence is greater than an explained absence which means that there is a lack of incentive to attend for that day once late. This paper went on, however, to explain that stimulation within the workplace had a direct correlation to lateness, where highly engaging environments boast lesser numbers of late employees. The method to do this is with an abstract incentive (to be described within the Design Opportunity section), hence changing the behaviour of all the tardy students.
 
-## Design Process
-### Idea Generation
+## 4.3 Design Process
+### 4.3.1 Idea Generation
 We process the first interview of the idea generation, access the [result of the first interview](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults).
 
-### Feedback of the Project Idea
+### 4.3.2 Feedback of the Project Idea
 After we have the idea of the first prototype, we process the presentation about our concept. Access the [feedback of presentation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Feedback-of-First-Presentation).
 
 Then we process an online survey about our project idea. The result of online survey is showing [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-Online-Survey).
 
-### Proposal Phase
+### 4.3.3 Proposal Phase
 After the 3 steps shown above, we wrote the proposal at this phase. We mainly introduced the research results for this problem domain of lateness behaviour, the design opportunities, plan in future and the team advantages. The details showed in [Proposal](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Proposal)
 
-### Low-fidelity Prototype
+### 4.3.4 Low-fidelity Prototype
 Base on the first interview result, we designed the first low-fidelity prototype. Access the [Low Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype).
 
-### High-fidelity Prototype
+### 4.3.5 High-fidelity Prototype
 After we finished the low-fidelity Prototype, we start to develop to the second prototype based on the feedback received. The High-fidelity Prototype can be accessed [here](https://glitch.com/edit/#!/frill-myrtle).
 
-### User Testing of High-fidelity Prototype
-#### Interview
+### 4.3.6 User Testing of High-fidelity Prototype
+#### 4.3.6.1 Interview
 When we finished the high-fidelity prototype, we start to invite people to test our prototype by following the [scenario script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script). We processed testing during the week 12 workshop and processed an interview after they using it. The results of the interview can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-High-fidelity-Prototype).
 
-#### TAM & SUS Testing
+#### 4.3.6.2 TAM & SUS Testing
 We processed the TAM & SUS Testing after the interview, the result can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-TAM-&-SUS-Testing). [Here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Cognitive-Walk-and-User-Evaluation) is the Cognitive Walkthrough and the User Evaluation
 
 
