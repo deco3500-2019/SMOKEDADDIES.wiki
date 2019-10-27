@@ -14,7 +14,7 @@
    [Scenario Script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script)
 
 
-   [Result of TAM & SUS Testing](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/TAM-&-SUS-Testing)
+   [Result of TAM & SUS Testing](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-TAM-&-SUS-Testing)
 
    [Interview about latebet High-fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-High-fidelity-Prototype)
 ## Promotion Materials
