@@ -46,7 +46,7 @@ After we finished the low-fidelity Prototype, we start to develop to the second 
 
 ### User Testing of High-fidelity Prototype
 #### Interview
-When we finished the high-fidelity prototype, we start to invite people to test our prototype. We processed testing during the week 12 workshop and processed an interview after they using it. The results of the interview can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-High-fidelity-Prototype).
+When we finished the high-fidelity prototype, we start to invite people to test our prototype by following the [scenario script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script). We processed testing during the week 12 workshop and processed an interview after they using it. The results of the interview can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-High-fidelity-Prototype).
 
 #### TAM & SUS Testing
 We processed the TAM & SUS Testing after the interview, the result can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-TAM-&-SUS-Testing). [Here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Cognitive-Walk-and-User-Evaluation) is the Cognitive Walkthrough and the User Evaluation
