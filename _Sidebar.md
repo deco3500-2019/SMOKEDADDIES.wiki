@@ -13,7 +13,6 @@
 
    [Scenario Script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script)
 
-   [User Testing Guide](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Testing-Protocal)
 
    [Result of TAM & SUS Testing](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/TAM-&-SUS-Testing)
 ## Promotion Materials
