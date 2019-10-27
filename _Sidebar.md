@@ -20,3 +20,4 @@
    [Analysis for latebet idea](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Analysis)
 
    [User Evaluation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Evaluation)
+   [Poster & Brochure](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Poster-&-Brochure)
