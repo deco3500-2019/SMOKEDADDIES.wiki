@@ -1,4 +1,4 @@
 <p align="center">
- <img src="https://user-images.githubusercontent.com/54055843/66530987-746fbd80-eb4d-11e9-8c31-b959d09609b7.png" width="300" height="300" text-align="center">
+ <img src="https://user-images.githubusercontent.com/54055843/67628684-75c31900-f8b5-11e9-94a9-9deed7dde06c.png"  text-align="center">
  <h3 align="center">Welcome to the SMOKEDADDIES wiki!</h3>
 </p>
