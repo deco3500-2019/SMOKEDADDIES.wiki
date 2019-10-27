@@ -42,6 +42,9 @@ After we have the idea of the first prototype, we process the presentation about
 
 Then we process an online survey about our project idea. The result of online survey is showing [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-Online-Survey).
 
+### Proposal Phase
+After the 3 steps shown above, we wrote the proposal at this phase. We mainly introduced the research results for this problem domain of lateness behaviour, the design opportunities, plan in future and the team advantages. The details showed in [Proposal](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Proposal)
+
 ### Low-fidelity Prototype
 Base on the first interview result, we designed the first low-fidelity prototype. Access the [Low Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype).
 
