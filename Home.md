@@ -10,7 +10,11 @@ The poster and the brochure were used as the introductions at the showcase. Thes
 ![brochure](https://user-images.githubusercontent.com/54055843/67630410-d280fc80-f8d2-11e9-87ec-2377cdabeb6c.png)
 
 # Prototype
-Access the Prototype from [Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
+There are two main prototypes for this product. One early prototype and the other is the perfection of the early prototype. The two prototypes are low-fidelity prototypes and high-fidelity prototypes. The low-fidelity prototype was proven by Python code. To demonstrate the functionalities of this product and the initial prototype of how to interact with users. The high-fidelity prototype is the prototype of Slackbot. The main purpose of the high-fidelity one is to tell the user how to implement our concept and design in Slackbot through the form Slack, which is a mobile and social platform that is often used in class. So, it is great to show our thoughts.
+
+Access the Low-fidelity Prototype from [Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
+
+Access the High-fidelity Prototype **@latebet** in the slack and check the coding stuff from https://glitch.com/edit/#!/frill-myrtle
 
 # How To Use It
 The entire use of the application has three main phases. The order is shown in the three
