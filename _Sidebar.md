@@ -15,16 +15,20 @@
 
    [High-Fidelity Prototype](https://glitch.com/edit/#!/frill-myrtle)
 ## Research Overview
-   [Interview for latebet idea](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults)
-
-   [Result of Online Survey](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-Online-Survey)
+   [Interview Data for latebet idea](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults)
+ 
+   [Raw Data of Online Survey](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-Online-Survey)
+   
+   [Results for Interview and Online Sruvey](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Testing-Analysis)
 
    [Scenario Script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script)
 
 
    [Result of TAM & SUS Testing](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-TAM-&-SUS-Testing)
 
-   [Interview about latebet High-fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-High-fidelity-Prototype)
+   [Final Prototype Interview Notes](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-High-fidelity-Prototype)
+
+   [Analysis of Final Prototype Testing](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Testing-Analysis)
 ## Promotion Materials
    [Feedback from the first presentation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Feedback-of-First-Presentation)
 
