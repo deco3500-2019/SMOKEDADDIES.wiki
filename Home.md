@@ -12,11 +12,11 @@ The poster and the brochure were used as the introductions at the showcase. Thes
 ***
 
 # 2. Prototype
-There are two main prototypes for this product. One early prototype and the other is the perfection of the early prototype. The two prototypes are low-fidelity prototypes and high-fidelity prototypes. The low-fidelity prototype was proven by Python code. To demonstrate the functionalities of this product and the initial prototype of how to interact with users. The high-fidelity prototype is the prototype of Slackbot. The main purpose of the high-fidelity one is to tell the user how to implement our concept and design in Slackbot through the form Slack, which is a mobile and social platform that is often used in class. So, it is great to show our thoughts.
+There are two main prototypes for this product. One early prototype and the other is the perfection of the early prototype. The FIRST prototype was proven by Python code. To demonstrate the functionalities of this product and the initial prototype of how to interact with users. The second prototype is the prototype of Slackbot. The main purpose of the second prototype is to tell the user how to implement our concept and design in Slackbot through the form Slack, which is a mobile and social platform that is often used in class. So, it is great to show our thoughts.
 
-Access the Low-fidelity Prototype from [Low-fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
+Access the first Prototype from [First Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
 
-Access the High-fidelity Prototype **@latebet** in the slack and check the coding stuff from https://glitch.com/edit/#!/frill-myrtle
+Access the Second Prototype **@latebet** in the slack and check the coding stuff from https://glitch.com/edit/#!/frill-myrtle
 
 ***
 
@@ -65,11 +65,11 @@ Further research was conducted in which we turned to potential users and intervi
 
 The analysis of both the first interview and and survey can be found here. This analysis helped us in creating both the first and second prototype for our system. This analysis is found [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Testing-Analysis-and-User-Testing)
 
-Base on the first interview result, we designed the first prototype. Access the [Low Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype).
+Base on the first interview result, we designed the first prototype. Access the [First Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype).
 
 After certain issues with the first prototype we moved the system to glitch in which we could use this system to easily create a slack bot. After some time the current prototype was made. The code for the prototype can be found [here](https://glitch.com/edit/#!/frill-myrtle). To see the bot in action, add the slackbot called latebet into the channel and say '@latebet Hello'.
 
-Finally we tested the first prototype, we invited people to test our prototype by following the [scenario script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script). We processed testing during the week 12 workshop and processed an interview after they using it. The raw data of the interview can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-High-fidelity-Prototype). The analysis can be found [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Testing-Analysis).
+Finally we tested the first prototype, we invited people to test our prototype by following the [scenario script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script-For-Testing). We processed testing during the week 12 workshop and processed an interview after they using it. The raw data of the interview can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-Second-Prototype). The analysis can be found [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Testing-Analysis).
 
 From the user testing, we processed the TAM Testing after the interview, the result can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-TAM-Testing). And [Here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Cognitive-Walkthrough-and-User-Evaluation) is the Cognitive Walkthrough and the User Evaluation
 
