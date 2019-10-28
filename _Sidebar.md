@@ -11,9 +11,9 @@
    
 
 ## Design Process
-   [Low-Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
+   [First Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype)
 
-   [High-Fidelity Prototype](https://glitch.com/edit/#!/frill-myrtle)
+   [Second Prototype](https://glitch.com/edit/#!/frill-myrtle)
 ## Research Overview
    [Interview Data for latebet idea](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults)
  
