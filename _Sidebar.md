@@ -28,4 +28,4 @@
 ## Promotion Materials
    [Feedback from the first presentation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Feedback-of-First-Presentation)
 
-   [Cognitive Walk and User Evaluation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Cognitive-Walk-and-User-Evaluation)
+   [Cognitive Walk and User Evaluation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Cognitive-Walkthrough-and-User-Evaluation)
