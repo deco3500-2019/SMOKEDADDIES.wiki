@@ -28,6 +28,17 @@ icons below.
 
 - The final phase is the __“Dividing”__, points from the pool will be divided to participants based on the results of the bet. The number of points of the loser will be assigned to the winner. The betting results and the points dividing will be raised at the start of the class.
 
+- To  __Declare__ one must say "Hello" to the slack bot like so: '@latebet Hello'. Doing so the bot will respond to the user informing them of the bot as well as giving the user who said hello 100 points. When informing the user, the bot gives the bot three commands to choose from, '@latebet show points', '@latebet place bet' and '@latebet show points'. These commands allow the user to see more information on how to place a bet, how to view their points and how to see current bets that have taken place. 
+
+ - To __Bet__, after the user had said hello, the user is able to '@latebet place bet', by doing so the user is given more information on how to bet. Theey're able to bet using two different methods. The easier method which is for first time betters or the quick bet. To bet type '@latebet bet that (user) will be (early/on-time/late) to (Course) (Class No.), I bet (points) points. This is the suggested betting command that is given to users. The other method is '@latebet quick bet (user who will be arriving) (early/on-time/late) (Course) (Class No.) (points willing to bet). This other betting method is for the more experienced in which want to make quick bets. Although if any user has bet on someone coming into class, the bot will promt the user with a message saying that they cannot bet on this person due to someone else betting on them. This was done that multiple people cound't bet on the same user and steal all their points. Lastly the better will be stopped if they try to spend more points then they have, this encourages users to bet wisely.
+
+- After betting the user is then able to see all bets placed from every user ('@latebet show bets') as well as check how many points they have left after betting ('@latebet show points). 
+
+- The __Dividing__ of points was not yet implemented into the system, however the proccess would of incorporated the system using location base system to 'check' into class. Then the points bet on the user would go to whoever bet correctly or arrived opposite to what was bet on them.
+
+- Another unimplemented feature was the stopping of bets. This would of used the bot to not register any bets within the one hour before class starts. This is due to the fact that users being bet of would not have enough time to make it to class and hence might even encourage them to not turn up at all as they know they have no chance of making it in time. hence if someone was bet one or more hours prior to class then the person being bet on could change that.
+
+
 # 4. Summary
 ## 4.1 Concept Description
 Latebet is a Slackbot that aims to solve the current issue surrounding students behaviour in tardiness. We, Smokedaddies, want to reduce and reinforce this unwanted behaviour through this fun way. Users may bet on their peers in hopes that betting encourages their peer to come to class on time. In hopes that students are determined to prove others wrong, this  Slackbot helps in enforcing users into coming to class on time. Gradually this should increase the user’s tardiness in coming to class on time. The point system is an additional feature that encourages users to bet so that there is a reward system for betting correctly.
