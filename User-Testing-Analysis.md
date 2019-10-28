@@ -36,3 +36,4 @@ o	He's now super aware of everyone who walks through the door
 •	Don't focus on the SUS score
 
 To summarise, the statements gathered from the user interview were resoundingly positive. The main flaws with the system though lay within the need to have a pre-existing relationship with his classmates or students, as to know whether or not they would be comfortable being bet on or placing bets on others. The risk that is present with this system is making people feel uncomfortable and/or uneasy about being in the class, which gave rise to the idea that an opt out should be incorporated into the app for the sake of those too introverted to wish to partake in the betting.
+Along with this however, as can be seen in the summary points that the system did give people the desired feeling of excitement/anticipation. Upon arrival, everyone who had a bet placed on them arrived with a smile looking around for the person that gambled on them being early/late. 
