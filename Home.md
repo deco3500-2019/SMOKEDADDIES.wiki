@@ -48,32 +48,24 @@ The focuses are on human behaviour, though more specifically tardiness in univer
 
 ## 4.3 Design Process
 ![desin process](https://user-images.githubusercontent.com/54055843/67639038-d8a8c480-f936-11e9-9fc7-21d797754c2d.png)
-### 4.3.1 Idea Generation
-We process the first interview of the idea generation, access the [result of the first interview](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults).
 
-### 4.3.2 Feedback of the Project Idea
-After we have the idea of the first prototype, we process the presentation about our concept. Access the [feedback of presentation](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Feedback-of-First-Presentation).
+The initial idea came from a group brainstorming session on how we could better the lives of students throughout university. The original idea was focuded towards a healthy lifestyle but shifted to correcting behaviour after SMOKEDADDIES became more intrigued in the idea of helping people become a better person. 
 
-Then we process an online survey about our project idea. The result of online survey is showing [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-Online-Survey).
+After our group decided on fixing peoples behaviour in timemanagement and it's relation on correcting someones latness behaviour, we started to do the research under this concept domain. The researchcan be found in [Background Research](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Background-Research)
 
-### 4.3.3 Background Research
-After we have some initial concepts and ideas, we started to do the research under this concept domain. The researches and the founds showed in [Background Research](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Background-Research)
+After some research was conducted a proposal was created in which we converted all the inromation gathered form the research into a document. We mainly introduced the research results for this problem domain of lateness behaviour, the design opportunities, plan in future and the team advantages. The summarised information is shown in the[Proposal](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Proposal)
 
-### 4.3.4 Proposal Phase
-After the 3 steps shown above, we wrote the proposal at this phase. We mainly introduced the research results for this problem domain of lateness behaviour, the design opportunities, plan in future and the team advantages. The details showed in [Proposal](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Proposal)
+Further research was conducted in which we turned to potential users and interviewed them to gather more information on how we could create a system and if they would use the system. We created the first interview questions based of areas of the studies that was not covered in the fomral research. These questions would help us in identifying a system in which we could create that could help in correcting behaviour. These questions and raw data from the interviews can be found here in [result of the first interview](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-Reults). We also conducted an online survey for out project. The online survey  raw data is shown [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-Online-Survey).
 
-### 4.3.5 Low-fidelity Prototype
-Base on the first interview result, we designed the first low-fidelity prototype. Access the [Low Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype).
+The analysis of both the first interview and and survey can be found here. This analysis helped us in creating both the first and second prototype for our system. This analysis is found [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Testing-Analysis-and-User-Testing)
 
-### 4.3.6 High-fidelity Prototype
-After we finished the low-fidelity Prototype, we start to develop to the second prototype based on the feedback received. The High-fidelity Prototype can be accessed [here](https://glitch.com/edit/#!/frill-myrtle).
+Base on the first interview result, we designed the first prototype. Access the [Low Fidelity Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype).
 
-### 4.3.7 User Testing of High-fidelity Prototype
-#### 4.3.7.a Interview
-When we finished the high-fidelity prototype, we start to invite people to test our prototype by following the [scenario script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script). We processed testing during the week 12 workshop and processed an interview after they using it. The results of the interview can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-High-fidelity-Prototype).
+After certain issues with the first prototype we moved the system to glitch in which we could use this system to easily create a slack bot. After some time the current prototype was made. The code for the prototype can be found [here](https://glitch.com/edit/#!/frill-myrtle). To see the bot in action, add the slackbot called latebet into the channel and say '@latebet Hello'.
 
-#### 4.3.7.b TAM & SUS Testing
-We processed the TAM & SUS Testing after the interview, the result can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-TAM-&-SUS-Testing). [Here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Cognitive-Walk-and-User-Evaluation) is the Cognitive Walkthrough and the User Evaluation
+Finally we tested the first prototype, we invited people to test our prototype by following the [scenario script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script). We processed testing during the week 12 workshop and processed an interview after they using it. The raw data of the interview can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-High-fidelity-Prototype). The analysis can be found [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Testing-Analysis).
+
+From the user testing, we processed the TAM & SUS Testing after the interview, the result can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-TAM-&-SUS-Testing). And [Here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Cognitive-Walk-and-User-Evaluation) is the Cognitive Walkthrough and the User Evaluation
 
 
 
