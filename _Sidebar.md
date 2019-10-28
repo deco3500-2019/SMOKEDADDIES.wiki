@@ -21,7 +21,7 @@
    
    [Results for Interview and Online Sruvey](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Testing-Analysis)
 
-   [Scenario Script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script)
+   [Scenario Script For Testing](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script-For-Testing)
 
 
    [Result of TAM Testing](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-TAM-&-SUS-Testing)
