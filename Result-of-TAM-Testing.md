@@ -1,4 +1,4 @@
-![Result of TAM & SUS Testing](https://user-images.githubusercontent.com/33112883/67635701-6e335c80-f915-11e9-9b41-0afd2aed75c6.png)
+![Result of TAM Testing](https://user-images.githubusercontent.com/30680261/67654559-aaa89c00-f999-11e9-987d-00224df97de6.png)
 
 The following is the results from the tam analysis: 
 
