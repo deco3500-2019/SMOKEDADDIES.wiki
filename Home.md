@@ -67,11 +67,12 @@ The analysis of both the first interview and and survey can be found here. This 
 
 Base on the first interview result, we designed the first prototype. Access the [First Prototype](https://github.com/deco3500-2019/SMOKEDADDIES/tree/master/prototype).
 
-After certain issues with the first prototype we moved the system to glitch in which we could use this system to easily create a slack bot. After some time the current prototype was made. The code for the prototype can be found [here](https://glitch.com/edit/#!/frill-myrtle). To see the bot in action, add the slackbot called latebet into the channel and say '@latebet Hello'.
 
-Finally we tested the first prototype, we invited people to test our prototype by following the [scenario script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script-For-Testing). We processed testing during the week 12 workshop and processed an interview after they using it. The raw data of the interview can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-Second-Prototype). The analysis can be found [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Testing-Analysis).
+Finally we tested the first prototype, we invited people to test our prototype by following the [scenario script](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Scenario-Script-For-Testing). We had a group member pretend to be the bot and a user use the system like the bot would. By doing so we were able to simulate the enviornment that a user would be in when using the system, in doing so we were able toget valuable feedback. We processed testing during the week 12 workshop and processed an interview after they using it. The raw data of the interview can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Interview-for-Latebet-Second-Prototype). The analysis can be found [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/User-Testing-Analysis).
 
-From the user testing, we processed the TAM Testing after the interview, the result can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-TAM-Testing). And [Here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Cognitive-Walkthrough-and-User-Evaluation) is the Cognitive Walkthrough and the User Evaluation
+From the user testing, we processed the TAM Testing after the interview, the result can be accessed [here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Result-of-TAM-Testing). And [Here](https://github.com/deco3500-2019/SMOKEDADDIES/wiki/Cognitive-Walkthrough-and-User-Evaluation) is the Cognitive Walkthrough and the User Evaluation.
+
+After certain issues with the first prototype we moved the system to glitch in which we could use this system to easily create a slack bot. After some time the current prototype was made and was presented during the Week 13 demonstration. The code for the prototype can be found [here](https://glitch.com/edit/#!/frill-myrtle). To see the bot in action, add the slackbot called latebet into the channel and say '@latebet Hello'.
 
 ***
 
